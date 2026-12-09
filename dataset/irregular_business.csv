@@ -1,0 +1,33 @@
+transactionDate,type,category,amount,description,referenceId
+2026-11-01,INCOME,Retail Sales,16500,Counter sales of fans LED bulbs and electrical switches,IR-20261101-001
+2026-11-01,EXPENSE,Inventory Purchase,14500,Balaji Wholesale Cables invoice INV-409 payment,IR-20261101-002
+2026-11-02,EXPENSE,Inventory Purchase,14500,Balaji Wholesale Cables invoice INV-409 duplicate debit,IR-20261101-002
+2026-11-03,INCOME,Repair Services,4200,Inverter and stabilizer repair service fees,IR-20261103-004
+2026-11-05,REPAYMENT,Loan EMI,11000,Monthly micro-enterprise loan EMI debit,IR-20261105-005
+2026-11-08,INCOME,B2B Contract,34000,Lump-sum wiring material supply to local builder,IR-20261108-006
+2026-11-09,EXPENSE,Utilities,6200,Workshop commercial power bill payment via BBPS,IR-20261109-007
+2026-11-09,EXPENSE,Utilities,6200,Workshop commercial power bill repeated UPI payment,IR-20261109-008
+2026-11-11,EXPENSE,Shop Rent,14000,Monthly workshop and counter rent transfer,IR-20261111-009
+2026-11-14,INCOME,Retail Sales,5800,Low footfall weekend electrical accessories sales,IR-20261114-010
+2026-11-15,EXPENSE,Emergency Equipment,68500,Sudden unbudgeted replacement of burnt testing bench and compressor,IR-20261115-011
+2026-11-18,EXPENSE,Miscellaneous,1800,Unplanned cash withdrawal for petty workshop items,IR-20261118-012
+2026-11-18,EXPENSE,Miscellaneous,2400,Unplanned hardware spares cash purchase,IR-20261118-013
+2026-11-18,EXPENSE,Logistics & Delivery,1950,Same-day courier dispatch charge burst 1,IR-20261118-014
+2026-11-18,EXPENSE,Logistics & Delivery,2100,Same-day courier dispatch charge burst 2,IR-20261118-015
+2026-11-18,EXPENSE,Staff Advance,5000,Ad-hoc mid-month technician cash advance,IR-20261118-016
+2026-11-18,EXPENSE,Fuel & Travel,3200,Unusual same-day van fuel and toll expenses,IR-20261118-017
+2026-11-18,INCOME,Repair Services,2900,Walk-in motor rewinding repair receipt,IR-20261118-018
+2026-11-21,INCOME,Retail Sales,11400,Irregular electrical hardware retail sales,IR-20261121-019
+2026-11-22,EXPENSE,Inventory Purchase,9800,Switchgear and MCB stock restock from distributor,IR-20261122-020
+2026-11-25,EXPENSE,Marketing & Ads,29500,Sudden unscheduled festival hoarding and digital ad spend,IR-20261125-021
+2026-11-26,INCOME,B2B Contract,27500,Irregular contractor payment for apartment fitting,IR-20261126-022
+2026-11-27,REPAYMENT,Supplier Credit,13500,Lumpy overdue settlement to cable distributor,IR-20261127-023
+2026-11-28,REPAYMENT,Supplier Credit,13500,Duplicate supplier settlement transferred twice within 24 hours,IR-20261127-023
+2026-11-29,EXPENSE,Staff Wages,14500,Irregular end-of-month technician payout,IR-20261129-025
+2026-11-30,INCOME,Retail Sales,6400,Month-end counter electrical parts sales,IR-20261130-026
+2026-12-01,EXPENSE,Inventory Purchase,11200,Copper wire coils purchase via NEFT,IR-20261201-027
+2026-12-02,INCOME,Repair Services,3800,Stabilizer and fan coil repair receipts,IR-20261202-028
+2026-12-03,EXPENSE,Penalty & Late Fee,4500,Delayed GST filing and supplier late payment penalty,IR-20261203-029
+2026-12-04,INCOME,Retail Sales,19800,Sudden bulk inverter battery sale,IR-20261204-030
+2026-12-05,EXPENSE,Shop Maintenance,3600,Workshop shutter welding and wiring repair,IR-20261205-031
+2026-12-06,REPAYMENT,Loan EMI,11000,Monthly micro-enterprise loan EMI debit,IR-20261206-032

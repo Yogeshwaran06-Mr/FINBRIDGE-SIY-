@@ -1,0 +1,36 @@
+transactionDate,type,category,amount,description,referenceId
+2026-11-01,INCOME,Retail Sales,18450,Daily POS and UPI kirana counter sales,HL-20261101-001
+2026-11-01,EXPENSE,Inventory Purchase,11200,Wholesale rice wheat and pulses stock from APMC mandi,HL-20261101-002
+2026-11-02,INCOME,Retail Sales,19200,Sunday grocery and dairy counter sales via UPI and cash,HL-20261102-003
+2026-11-03,EXPENSE,Shop Rent,15000,Monthly shop lease payment to landlord via NEFT,HL-20261103-004
+2026-11-03,INCOME,B2B Supply,14500,Timely weekly provision supply settlement from hostel mess,HL-20261103-005
+2026-11-04,INCOME,Retail Sales,16800,Daily retail counter and home delivery collections,HL-20261104-006
+2026-11-04,EXPENSE,Packaging & Supplies,1850,Eco carry bags billing rolls and packing tape,HL-20261104-007
+2026-11-05,REPAYMENT,Loan EMI,12500,Monthly MUDRA working capital term loan EMI auto-debit,HL-20261105-008
+2026-11-05,INCOME,Retail Sales,17600,Daily counter sales and PhonePe merchant settlement,HL-20261105-009
+2026-11-06,EXPENSE,Inventory Purchase,13400,Cooking oil spices and packaged FMCG restock,HL-20261106-010
+2026-11-07,INCOME,Retail Sales,21300,Weekend grocery rush UPI and card collections,HL-20261107-011
+2026-11-08,EXPENSE,Utilities,3400,Commercial electricity bill and cold storage power,HL-20261108-012
+2026-11-08,INCOME,Retail Sales,20400,Sunday household provisions and beverage sales,HL-20261108-013
+2026-11-09,INCOME,B2B Supply,15200,On-time catering dry goods invoice INV-114 settlement,HL-20261109-014
+2026-11-10,EXPENSE,Staff Wages,16000,Fortnightly wages for two store helpers via IMPS,HL-20261110-015
+2026-11-11,INCOME,Retail Sales,17900,Mid-week retail counter sales and UPI collections,HL-20261111-016
+2026-11-12,EXPENSE,Inventory Purchase,12800,Dairy tea coffee and biscuit distributor invoice,HL-20261112-017
+2026-11-13,INCOME,Retail Sales,18600,Daily store POS and QR code sales settlement,HL-20261113-018
+2026-11-14,EXPENSE,Logistics & Delivery,1950,Local e-rickshaw delivery charges for bulk orders,HL-20261114-019
+2026-11-15,INCOME,Retail Sales,22500,Weekend kirana and personal care sales,HL-20261115-020
+2026-11-16,INCOME,B2B Supply,14800,Timely weekly hostel provision invoice INV-121 payment,HL-20261116-021
+2026-11-17,EXPENSE,Inventory Purchase,14200,Staples sugar and detergent wholesale replenishment,HL-20261117-022
+2026-11-18,INCOME,Retail Sales,17400,Daily counter sales and digital wallet receipts,HL-20261118-023
+2026-11-19,EXPENSE,Telecom & POS,950,Store broadband and POS terminal monthly rental,HL-20261119-024
+2026-11-20,REPAYMENT,Supplier Credit,9000,Scheduled 15-day trade credit settlement to grain wholesaler,HL-20261120-025
+2026-11-21,INCOME,Retail Sales,21800,Saturday retail sales and neighborhood bulk orders,HL-20261121-026
+2026-11-22,INCOME,Retail Sales,19900,Sunday counter sales and UPI settlements,HL-20261122-027
+2026-11-23,EXPENSE,Inventory Purchase,13100,Restock of edible oils flour and snacks,HL-20261123-028
+2026-11-24,INCOME,B2B Supply,15600,On-time office pantry supply settlement INV-129,HL-20261124-029
+2026-11-25,EXPENSE,Staff Wages,16000,Second fortnight helper salaries paid on schedule,HL-20261125-030
+2026-11-26,INCOME,Retail Sales,18200,Daily POS and UPI store counter revenue,HL-20261126-031
+2026-11-27,EXPENSE,Shop Maintenance,1600,Routine weighing scale calibration and shelf cleaning,HL-20261127-032
+2026-11-28,INCOME,Retail Sales,22100,End-of-month grocery and staples sales,HL-20261128-033
+2026-11-29,EXPENSE,Inventory Purchase,12900,Scheduled monthly inventory top-up from distributor,HL-20261129-034
+2026-11-30,INCOME,Retail Sales,20700,Month-end retail sales and timely credit card settlements,HL-20261130-035

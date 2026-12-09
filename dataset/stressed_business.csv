@@ -1,0 +1,34 @@
+transactionDate,type,category,amount,description,referenceId
+2026-11-01,INCOME,Retail Sales,9200,Slow weekday footwear counter sales via cash and UPI,ST-20261101-001
+2026-11-01,EXPENSE,Shop Rent,22000,High prime-market showroom rent due on first,ST-20261101-002
+2026-11-02,EXPENSE,Inventory Purchase,28500,Delayed leather footwear wholesale consignment payment,ST-20261102-003
+2026-11-03,INCOME,Retail Sales,8400,Daily retail footwear sales below seasonal target,ST-20261103-004
+2026-11-04,REPAYMENT,Loan EMI,18500,NBFC working capital term loan EMI auto-debit,ST-20261104-005
+2026-11-05,EXPENSE,Utilities,6400,Showroom air-conditioning and lighting electricity bill,ST-20261105-006
+2026-11-06,INCOME,B2B Partial Settlement,7500,Partial payment received on overdue INV-204 from sub-dealer,ST-20261106-007
+2026-11-07,EXPENSE,Staff Wages,19500,Monthly salaries for showroom sales staff,ST-20261107-008
+2026-11-08,INCOME,Retail Sales,11800,Weekend retail sales and discount clearance receipts,ST-20261108-009
+2026-11-09,REPAYMENT,Supplier Credit,16000,Overdue trade credit installment to Agra footwear supplier,ST-20261109-010
+2026-11-10,EXPENSE,Logistics & Freight,5200,Urgent intercity parcel freight surcharge for stock,ST-20261110-011
+2026-11-12,INCOME,Retail Sales,7900,Low mid-week walk-in sales via UPI,ST-20261112-012
+2026-11-13,EXPENSE,Inventory Purchase,24000,Mandatory minimum order restock for winter stock,ST-20261113-013
+2026-11-14,REPAYMENT,Equipment Loan,9800,POS and billing hardware finance monthly EMI,ST-20261114-014
+2026-11-15,INCOME,Retail Sales,10600,Saturday retail footwear sales,ST-20261115-015
+2026-11-16,EXPENSE,Marketing & Discounts,4800,Local pamphlet and festival clearance banner expense,ST-20261116-016
+2026-11-17,INCOME,B2B Partial Settlement,6200,Delayed second installment from regional retailer INV-204,ST-20261117-017
+2026-11-18,EXPENSE,Bank Charges,1450,Cheque bounce and minimum balance penalty charges,ST-20261118-018
+2026-11-19,REPAYMENT,Short-Term Credit,14000,Short-term informal supplier advance repayment,ST-20261119-019
+2026-11-20,INCOME,Retail Sales,8800,Daily counter sales with thin gross margin,ST-20261120-020
+2026-11-21,EXPENSE,Inventory Purchase,21500,Wholesale sports shoes stock invoice payment,ST-20261121-021
+2026-11-22,INCOME,Retail Sales,12100,Sunday showroom sales via card and UPI,ST-20261122-022
+2026-11-23,EXPENSE,Tax & Compliance,5600,Quarterly GST late fee and accounting retainer,ST-20261123-023
+2026-11-24,REPAYMENT,NBFC Overdraft Interest,7200,Monthly overdraft interest debit on working capital line,ST-20261124-024
+2026-11-25,INCOME,Retail Sales,7600,Quiet weekday store collections,ST-20261125-025
+2026-11-26,EXPENSE,Shop Maintenance,3900,Urgent shutter motor and showroom AC repair,ST-20261126-026
+2026-11-27,INCOME,B2B Delayed Collection,9500,Late receivable collected 22 days past invoice due date,ST-20261127-027
+2026-11-28,EXPENSE,Inventory Purchase,19800,Supplier COD purchase due to suspended credit terms,ST-20261128-028
+2026-11-29,REPAYMENT,Upcoming Loan EMI,18500,Pre-funded reserve debit for upcoming NBFC EMI cycle,ST-20261129-029
+2026-11-30,INCOME,Retail Sales,11200,Month-end retail clearance sales,ST-20261130-030
+2026-12-01,EXPENSE,Shop Rent,22000,Next month showroom rent obligation,ST-20261201-031
+2026-12-02,INCOME,Retail Sales,8100,Early December weekday retail receipts,ST-20261202-032
+2026-12-03,REPAYMENT,Supplier Credit,12000,Scheduled supplier credit repayment under cash strain,ST-20261203-033
