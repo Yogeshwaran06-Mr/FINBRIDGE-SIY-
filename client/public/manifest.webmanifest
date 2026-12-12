@@ -1,0 +1,17 @@
+{
+  "name": "FinBridge SIY – MSME Financial Intelligence",
+  "short_name": "FinBridge SIY",
+  "description": "AI-Powered Predictive Financial Intelligence and Credit Readiness Platform for MSMEs",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0B162C",
+  "theme_color": "#0B162C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
