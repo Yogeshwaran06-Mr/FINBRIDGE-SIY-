@@ -28,6 +28,7 @@ pnpm-debug.log*
 
 # Runtime / Uploads / Cache
 server/uploads/
+server/backups/
 tmp/
 .cache/
 coverage/
